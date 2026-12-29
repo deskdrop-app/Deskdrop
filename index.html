@@ -110,4 +110,4 @@ else if(f.id=='pass'&&!$('#ok').checked)m='Accept the terms to create your accou
 if(m)return f.querySelector('.err').textContent=m;
 const btn=f.querySelector('.end');const label=btn.textContent;btn.disabled=true;btn.textContent='Please wait…';submit(f).catch(()=>f.querySelector('.err').textContent='Couldn’t connect. Try again.').finally(()=>{btn.disabled=false;btn.textContent=label})});
 setTimeout(async()=>{const r=sb&&await sb.auth.getSession();if(!recovering)go(r&&r.data.session?'welcome':'home')},1800);
-</script></body></html>
+</script></body></html> 
